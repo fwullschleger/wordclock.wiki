@@ -16,10 +16,14 @@ You can either clone the github repository if you're familiar with git or you ca
 * Select the board *Arduino nano* (see screenshot below). If the board is not available, use the Board manager to download it.
 ![Board selection](https://github.com/fablabs-ch/wordclock/raw/master/images/wiki/arduino_ide_board_selection.png)
 
-* Select the processor ATmega328
-* Select the good COM port (sometimes the name of the board will be display next to the COM port number, if not, it's not really an issue)
+* Select the processor ATmega328 **(Old Bootloader)**
+* Select the port /dev/ttyUSB0
+  * **On Linux:** `sudo chmod a+rw /dev/ttyACM0`, otherwise Permission denied on /dev/ttyACM0 is thrown
 * Click on the "arrow right* icon (upload). This will compile then upload the code on your arduino board.
 ![Board selection](https://github.com/fablabs-ch/wordclock/raw/master/images/wiki/arduino_ide_upload_code.png)
+
+## Linux Prerequisites
+
 
 # Layout (language)
 ## Changing the layout
